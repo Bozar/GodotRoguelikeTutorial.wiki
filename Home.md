@@ -10,5 +10,5 @@ This tutorial guides you to build a simple Roguelike game with Godot engine. You
 6. [Restrict movement.](06) Prevent PC from leaving the map or passing through walls.
 7. [PC attacks NPC.](07) Bump attack and remove an NPC. Let NPC respond to PC.
 8. [Add GUI.](08) Redesign GUI layout and update text dynamically.
-9. [Initialize or reload the game.](09) Put NPCs in random places. Press Space to restart.
+9. [Reload or randomize the game.](09) Press Space to restart. Put NPCs in random places.
 10. [Write helper scripts.](10) Some tips to improve developer's QOL.
