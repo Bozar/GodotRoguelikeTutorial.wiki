@@ -1,6 +1,8 @@
 # Godot Roguelike Tutorial
 
-This tutorial guides you to build a simple Roguelike game with Godot engine. You can find the sample code [here](https://github.com/Bozar/GodotRoguelikeTutorial). The finished demo is available in another [repository](https://github.com/Bozar/GodotRoguelikeDemo). The guide includes ten chapters. Below is a brief introduction.
+This tutorial guides you to build a simple Roguelike game with Godot engine. You can find the sample code [here](https://github.com/Bozar/GodotRoguelikeTutorial). The finished demo is available in another [repository](https://github.com/Bozar/GodotRoguelikeDemo). The guide includes ten chapters. You can view the screenshot for the final product at the beginning of [Chapter 9](09).
+
+Below is a brief introduction.
 
 1. [Before you start.](01) Download Godot Engine. Set Visual Studio Code. Read  official document.
 2. [Export your first project.](02) Add folders to manage files. Add a sprite to the game. Tweak export settings.
